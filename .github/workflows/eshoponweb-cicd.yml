@@ -9,7 +9,7 @@ env:
   LOCATION: southeastasia
   TEMPLATE-FILE: infra/webapp.bicep
   SUBSCRIPTION-ID: bcd3e572-a5a5-4d26-a04c-7063f7b77f46
-  WEBAPP-NAME: eshoponweb-webapp-eugene
+  WEBAPP-NAME: appserviceplan-eshoponweb-webapp58887117
 
 jobs:
   #Build, test and publish .net web project in repository
